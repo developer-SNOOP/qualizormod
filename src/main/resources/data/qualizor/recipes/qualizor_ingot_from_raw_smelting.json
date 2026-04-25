@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "qualizor:raw_qualizor"
+  },
+  "result": "qualizor:qualizor_ingot",
+  "experience": 1.0,
+  "cookingtime": 200
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "qualizor:block/qualizor_pillar_top",
+    "side": "qualizor:block/qualizor_pillar"
+  }
+}

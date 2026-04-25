@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "qualizor:qualizor_ingot"
+    }
+  ],
+  "result": {
+    "item": "qualizor:qualizor_nugget",
+    "count": 9
+  }
+}

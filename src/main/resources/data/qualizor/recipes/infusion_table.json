@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QDQ",
+    "OBO",
+    "OOO"
+  ],
+  "key": {
+    "Q": {
+      "item": "qualizor:qualizor_ingot"
+    },
+    "D": {
+      "item": "qualizor:darkium_ingot"
+    },
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "B": {
+      "item": "minecraft:book"
+    }
+  },
+  "result": {
+    "item": "qualizor:infusion_table",
+    "count": 1
+  }
+}

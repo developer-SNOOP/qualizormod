@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="qualizor"
+version="26.1.2"
+displayName="Qualizor"
+description='''
+Qualizor mod adds two new ores — Qualizor and Darkium — with full sets of tools, armor, decorative blocks, and new game mechanics.
+
+Features:
+- Qualizor Ore & Darkium Ore with deepslate variants
+- Complete tool sets (sword, pickaxe, axe, shovel, hoe) for both materials
+- Full armor sets with special effects
+- Decorative blocks: lamps, pillars, bricks
+- Infusion Table for item repair
+- Magnet effect with full Darkium armor
+- Armor set bonuses (speed, haste, resistance, night vision)
+- Weapon effects (Wither on Darkium sword, Glowing on Qualizor sword)
+'''
+[[dependencies.qualizor]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.qualizor]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

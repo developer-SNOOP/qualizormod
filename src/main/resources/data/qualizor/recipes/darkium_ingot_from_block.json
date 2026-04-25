@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "qualizor:darkium_block"
+    }
+  ],
+  "result": {
+    "item": "qualizor:darkium_ingot",
+    "count": 9
+  }
+}

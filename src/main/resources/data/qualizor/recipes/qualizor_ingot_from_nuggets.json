@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NNN",
+    "NNN",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "item": "qualizor:qualizor_nugget"
+    }
+  },
+  "result": {
+    "item": "qualizor:qualizor_ingot",
+    "count": 1
+  }
+}

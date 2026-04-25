@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "qualizor:raw_qualizor_block"
+    }
+  ],
+  "result": {
+    "item": "qualizor:raw_qualizor",
+    "count": 9
+  }
+}

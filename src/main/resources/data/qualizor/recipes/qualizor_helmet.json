@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "I I"
+  ],
+  "key": {
+    "I": {
+      "item": "qualizor:qualizor_ingot"
+    }
+  },
+  "result": {
+    "item": "qualizor:qualizor_helmet",
+    "count": 1
+  }
+}

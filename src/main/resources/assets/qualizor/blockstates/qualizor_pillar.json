@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "axis=x": { "model": "qualizor:block/qualizor_pillar", "x": 90, "y": 90 },
+    "axis=y": { "model": "qualizor:block/qualizor_pillar" },
+    "axis=z": { "model": "qualizor:block/qualizor_pillar", "x": 90 }
+  }
+}

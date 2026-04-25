@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "RRR",
+    "RRR"
+  ],
+  "key": {
+    "R": {
+      "item": "qualizor:raw_darkium"
+    }
+  },
+  "result": {
+    "item": "qualizor:raw_darkium_block",
+    "count": 1
+  }
+}

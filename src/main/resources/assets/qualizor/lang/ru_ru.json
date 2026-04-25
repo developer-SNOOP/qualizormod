@@ -1,0 +1,51 @@
+{
+  "creativetab.qualizor_tab": "Qualizor",
+
+  "item.qualizor.qualizor_ingot": "Слиток Квализора",
+  "item.qualizor.raw_qualizor": "Необработанный Квализор",
+  "item.qualizor.darkium_ingot": "Слиток Даркиума",
+  "item.qualizor.raw_darkium": "Необработанный Даркиум",
+  "item.qualizor.qualizor_nugget": "Кусочек Квализора",
+  "item.qualizor.darkium_nugget": "Кусочек Даркиума",
+
+  "item.qualizor.qualizor_sword": "Меч Квализора",
+  "item.qualizor.qualizor_pickaxe": "Кирка Квализора",
+  "item.qualizor.qualizor_axe": "Топор Квализора",
+  "item.qualizor.qualizor_shovel": "Лопата Квализора",
+  "item.qualizor.qualizor_hoe": "Мотыга Квализора",
+
+  "item.qualizor.darkium_sword": "Меч Даркиума",
+  "item.qualizor.darkium_pickaxe": "Кирка Даркиума",
+  "item.qualizor.darkium_axe": "Топор Даркиума",
+  "item.qualizor.darkium_shovel": "Лопата Даркиума",
+  "item.qualizor.darkium_hoe": "Мотыга Даркиума",
+
+  "item.qualizor.qualizor_helmet": "Шлем Квализора",
+  "item.qualizor.qualizor_chestplate": "Нагрудник Квализора",
+  "item.qualizor.qualizor_leggings": "Поножи Квализора",
+  "item.qualizor.qualizor_boots": "Ботинки Квализора",
+
+  "item.qualizor.darkium_helmet": "Шлем Даркиума",
+  "item.qualizor.darkium_chestplate": "Нагрудник Даркиума",
+  "item.qualizor.darkium_leggings": "Поножи Даркиума",
+  "item.qualizor.darkium_boots": "Ботинки Даркиума",
+
+  "block.qualizor.qualizor_ore": "Руда Квализора",
+  "block.qualizor.deepslate_qualizor_ore": "Глубинная руда Квализора",
+  "block.qualizor.darkium_ore": "Руда Даркиума",
+  "block.qualizor.deepslate_darkium_ore": "Глубинная руда Даркиума",
+  "block.qualizor.qualizor_block": "Блок Квализора",
+  "block.qualizor.darkium_block": "Блок Даркиума",
+  "block.qualizor.raw_qualizor_block": "Блок необработанного Квализора",
+  "block.qualizor.raw_darkium_block": "Блок необработанного Даркиума",
+  "block.qualizor.qualizor_lamp": "Лампа Квализора",
+  "block.qualizor.darkium_lamp": "Лампа Даркиума",
+  "block.qualizor.qualizor_pillar": "Столб Квализора",
+  "block.qualizor.qualizor_bricks": "Кирпичи Квализора",
+  "block.qualizor.darkium_bricks": "Кирпичи Даркиума",
+  "block.qualizor.infusion_table": "Стол Инфузии",
+
+  "message.qualizor.infusion_success": "§aПредмет успешно инфузирован!",
+  "message.qualizor.infusion_fail": "§cЭтот предмет нельзя инфузировать.",
+  "message.qualizor.infusion_empty": "§eДержите предмет для инфузии."
+}

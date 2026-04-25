@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "I I",
+    "III",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "qualizor:darkium_ingot"
+    }
+  },
+  "result": {
+    "item": "qualizor:darkium_chestplate",
+    "count": 1
+  }
+}

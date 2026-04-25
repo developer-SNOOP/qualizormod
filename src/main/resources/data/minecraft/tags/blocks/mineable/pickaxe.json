@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "qualizor:qualizor_ore",
+    "qualizor:deepslate_qualizor_ore",
+    "qualizor:darkium_ore",
+    "qualizor:deepslate_darkium_ore",
+    "qualizor:qualizor_block",
+    "qualizor:darkium_block",
+    "qualizor:raw_qualizor_block",
+    "qualizor:raw_darkium_block",
+    "qualizor:qualizor_lamp",
+    "qualizor:darkium_lamp",
+    "qualizor:qualizor_pillar",
+    "qualizor:qualizor_bricks",
+    "qualizor:darkium_bricks",
+    "qualizor:infusion_table"
+  ]
+}

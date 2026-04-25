@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "II",
+    "II"
+  ],
+  "key": {
+    "I": {
+      "item": "qualizor:qualizor_ingot"
+    }
+  },
+  "result": {
+    "item": "qualizor:qualizor_bricks",
+    "count": 4
+  }
+}

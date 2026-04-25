@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "qualizor:qualizor_ore",
+    "qualizor:deepslate_qualizor_ore",
+    "qualizor:qualizor_block",
+    "qualizor:raw_qualizor_block"
+  ]
+}

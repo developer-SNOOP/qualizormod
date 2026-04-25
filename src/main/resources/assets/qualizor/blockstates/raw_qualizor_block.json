@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "qualizor:block/raw_qualizor_block" }
+  }
+}

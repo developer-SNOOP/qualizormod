@@ -1,0 +1,51 @@
+{
+  "creativetab.qualizor_tab": "Qualizor",
+
+  "item.qualizor.qualizor_ingot": "Qualizor Ingot",
+  "item.qualizor.raw_qualizor": "Raw Qualizor",
+  "item.qualizor.darkium_ingot": "Darkium Ingot",
+  "item.qualizor.raw_darkium": "Raw Darkium",
+  "item.qualizor.qualizor_nugget": "Qualizor Nugget",
+  "item.qualizor.darkium_nugget": "Darkium Nugget",
+
+  "item.qualizor.qualizor_sword": "Qualizor Sword",
+  "item.qualizor.qualizor_pickaxe": "Qualizor Pickaxe",
+  "item.qualizor.qualizor_axe": "Qualizor Axe",
+  "item.qualizor.qualizor_shovel": "Qualizor Shovel",
+  "item.qualizor.qualizor_hoe": "Qualizor Hoe",
+
+  "item.qualizor.darkium_sword": "Darkium Sword",
+  "item.qualizor.darkium_pickaxe": "Darkium Pickaxe",
+  "item.qualizor.darkium_axe": "Darkium Axe",
+  "item.qualizor.darkium_shovel": "Darkium Shovel",
+  "item.qualizor.darkium_hoe": "Darkium Hoe",
+
+  "item.qualizor.qualizor_helmet": "Qualizor Helmet",
+  "item.qualizor.qualizor_chestplate": "Qualizor Chestplate",
+  "item.qualizor.qualizor_leggings": "Qualizor Leggings",
+  "item.qualizor.qualizor_boots": "Qualizor Boots",
+
+  "item.qualizor.darkium_helmet": "Darkium Helmet",
+  "item.qualizor.darkium_chestplate": "Darkium Chestplate",
+  "item.qualizor.darkium_leggings": "Darkium Leggings",
+  "item.qualizor.darkium_boots": "Darkium Boots",
+
+  "block.qualizor.qualizor_ore": "Qualizor Ore",
+  "block.qualizor.deepslate_qualizor_ore": "Deepslate Qualizor Ore",
+  "block.qualizor.darkium_ore": "Darkium Ore",
+  "block.qualizor.deepslate_darkium_ore": "Deepslate Darkium Ore",
+  "block.qualizor.qualizor_block": "Block of Qualizor",
+  "block.qualizor.darkium_block": "Block of Darkium",
+  "block.qualizor.raw_qualizor_block": "Block of Raw Qualizor",
+  "block.qualizor.raw_darkium_block": "Block of Raw Darkium",
+  "block.qualizor.qualizor_lamp": "Qualizor Lamp",
+  "block.qualizor.darkium_lamp": "Darkium Lamp",
+  "block.qualizor.qualizor_pillar": "Qualizor Pillar",
+  "block.qualizor.qualizor_bricks": "Qualizor Bricks",
+  "block.qualizor.darkium_bricks": "Darkium Bricks",
+  "block.qualizor.infusion_table": "Infusion Table",
+
+  "message.qualizor.infusion_success": "§aItem infused successfully!",
+  "message.qualizor.infusion_fail": "§cThis item cannot be infused.",
+  "message.qualizor.infusion_empty": "§eHold an item to infuse it."
+}
